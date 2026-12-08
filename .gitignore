@@ -1,0 +1,10 @@
+
+# Maven build files
+target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.metadata/
+.settings/
